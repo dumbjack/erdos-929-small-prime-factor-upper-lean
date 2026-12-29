@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Erdos929.erdos_929.variants.trivial_upper"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false,
+  "definition_names": [
+    "Erdos929.AllHaveSmallPrimeFactor",
+    "Erdos929.S",
+    "Set.partialDensity",
+    "Set.HasDensity",
+    "Set.HasPosDensity"
+  ]
+}
